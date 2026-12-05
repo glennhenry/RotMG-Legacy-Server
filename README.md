@@ -16,7 +16,7 @@ Gameplay:
 
 Read [intro](https://github.com/glennhenry/RotMG-Legacy-Server/blob/main/docs/src/content/docs/intro.md) for documentation.
 
-_This project tries to reconstruct the game server-side behavior. This project is not official and is not associated with the original creators._
+_This project tries to reconstruct the game server-side behavior. Client and assets files are not included._
 
 Made with [Encore](https://github.com/glennhenry/Encore).
 
