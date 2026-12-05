@@ -2,6 +2,8 @@
 .kotlin
 .logs/
 deploy/
+/assets/clientsource
+/assets/game
 venue.secret.xml
 
 .gradle
